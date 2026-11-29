@@ -20,8 +20,10 @@ the user describes and returns a vetted shortlist to cherry-pick from or be insp
    - the user's own catalogue tool, if the profile (`profile.json` in the data folder, resolved by `CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" PLUGIN_DATA_OVERRIDE="${user_config.data_dir}" bash "${CLAUDE_PLUGIN_ROOT}/scripts/overlay-paths.sh" dir`) names one (they may already have it);
    - GitHub: `gh search code "<phrase>" --filename SKILL.md --limit 30` and
      `gh search repos "<phrase> skills" --sort stars --limit 15`;
-   - directories via web search: skills.sh, claude-plugins.dev, skillsmp.com, `awesome-*-skills`
-     lists, Anthropic's `anthropics/skills`.
+   - directories via web search: skills.sh, claude-plugins.dev, skillsmp.com, lobehub,
+     `awesome-*-skills` lists, Anthropic's `anthropics/skills`;
+   - sources the user's `cherry-pick.md` notes name (a library they follow).
+   Skip candidates already in `considered.json` in the data folder, unless asked.
    Use a subagent (model sonnet or haiku) for the sweep; ask for candidates as JSON
    `{name, repo, path, stars, last_commit, one_line}`.
 3. **Open every candidate's SKILL.md** before ranking: `gh api repos/<o>/<r>/contents/<path>/SKILL.md --jq .content | base64 -d`.

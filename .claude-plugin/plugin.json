@@ -1,6 +1,6 @@
 {
   "name": "skill-packaging",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own scattered ones, into your own public or private plugin, with licence checks, attribution, pinned provenance and marketplace registration.",
   "author": {
     "name": "Daniel Rosehill",

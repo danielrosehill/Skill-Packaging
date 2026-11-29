@@ -6,6 +6,7 @@
 |---|---|
 | Existing plugin | One of the user's plugins owns the area |
 | New plugin | Several picks share a subject with no home (name it for the subject, not "my-skills") |
+| Fold in | The user already has a skill for this; merge the upstream's better parts into it |
 | Loose skill | One personal helper, `~/.claude/skills/<name>/` (no marketplace) |
 
 Then the marketplace, from the profile: **public** or **private**. Rules:
