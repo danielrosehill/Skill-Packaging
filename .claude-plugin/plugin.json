@@ -1,0 +1,12 @@
+{
+  "name": "skill-cherry-picker",
+  "version": "1.0.0",
+  "description": "Cherry-pick agent skills from other people's plugins and repos, or gather your own scattered ones, into your own public or private plugin: licence checks, attribution, pinned provenance, marketplace registration.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Skill-Cherry-Picker",
+  "license": "MIT",
+  "keywords": ["skills", "plugins", "vendoring", "licensing", "attribution", "marketplace", "packaging"]
+}
