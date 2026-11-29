@@ -1,6 +1,6 @@
 {
   "name": "skill-cherry-picker",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Cherry-pick agent skills from other people's plugins and repos, or gather your own scattered ones, into your own public or private plugin: licence checks, attribution, pinned provenance, marketplace registration.",
   "author": {
     "name": "Daniel Rosehill",
@@ -8,5 +8,21 @@
   },
   "repository": "https://github.com/danielrosehill/Skill-Cherry-Picker",
   "license": "MIT",
-  "keywords": ["skills", "plugins", "vendoring", "licensing", "attribution", "marketplace", "packaging"]
+  "keywords": [
+    "skills",
+    "plugins",
+    "vendoring",
+    "licensing",
+    "attribution",
+    "marketplace",
+    "packaging"
+  ],
+  "userConfig": {
+    "data_dir": {
+      "type": "directory",
+      "title": "Data folder",
+      "description": "Your own settings for skill-cherry-picker. Leave empty to follow your default pattern (~/.config/plugin-data.env), else ~/.claude-user-data/skill-cherry-picker/",
+      "required": false
+    }
+  }
 }

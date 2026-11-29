@@ -7,7 +7,7 @@ description: Check cherry-picked skills for upstream changes and attribution gap
 
 ## Steps
 
-1. `python3 -I "${PLUGIN_ROOT}/scripts/cherry.py" outdated <plugin_root>`: recorded commit vs
+1. `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/cherry.py" outdated <plugin_root>`: recorded commit vs
    upstream HEAD for every skill in `THIRD_PARTY.json`.
 2. For each `upstream-moved` repo: `fetch` it, then
    `git -C <local_path> diff <recorded>..HEAD -- <path>` (fetch with `--ref` deep enough, or do a

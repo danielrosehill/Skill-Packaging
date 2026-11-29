@@ -17,7 +17,7 @@ the user describes and returns a vetted shortlist to cherry-pick from or be insp
 
 1. Restate the process as 2–4 search phrasings (the job, its inputs, its output, the service named).
 2. Search, widest-signal first, in parallel where possible:
-   - the user's own catalogue tool, if the profile names one (they may already have it);
+   - the user's own catalogue tool, if the profile (`profile.json` in the data folder, resolved by `CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" PLUGIN_DATA_OVERRIDE="${user_config.data_dir}" bash "${CLAUDE_PLUGIN_ROOT}/scripts/overlay-paths.sh" dir`) names one (they may already have it);
    - GitHub: `gh search code "<phrase>" --filename SKILL.md --limit 30` and
      `gh search repos "<phrase> skills" --sort stars --limit 15`;
    - directories via web search: skills.sh, claude-plugins.dev, skillsmp.com, `awesome-*-skills`

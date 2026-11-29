@@ -1,7 +1,8 @@
 # Profile: where picked skills go
 
-Per-user settings live outside the plugin, in `${WORKSPACE:skill-cherry-picker}/profile.json`
-(the user-data folder for this plugin; on a plain install, `~/.claude-user-data/skill-cherry-picker/`).
+Per-user settings live outside the plugin, in `profile.json` in the plugin's data folder: the
+user's default pattern from `~/.config/plugin-data.env`, the **Data folder** option in Claude Code,
+or `~/.claude-user-data/skill-cherry-picker/`. `scripts/overlay-paths.sh` resolves it.
 The `setup` skill writes it. Every other skill reads it first; if it is missing, run `setup`.
 
 ```json

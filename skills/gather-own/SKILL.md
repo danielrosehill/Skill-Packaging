@@ -13,7 +13,7 @@ Read first: `references/profile.md`, `references/placement.md`.
 
 ## Steps
 
-1. **Profile** (run `setup` if missing).
+1. **Profile**: `profile.json` in the data folder, resolved by `CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" PLUGIN_DATA_OVERRIDE="${user_config.data_dir}" bash "${CLAUDE_PLUGIN_ROOT}/scripts/overlay-paths.sh" dir` (run `setup` if missing).
 2. **Sweep** for SKILL.md files: `~/.claude/skills/*/`, `*/.claude/skills/*/` under the user's code
    folders, plugin clones in `plugins_dir`, and `skill_sources` from the profile. Frontmatter only
    (`name`, `description`), via a subagent if there are many. Exclude marketplace caches

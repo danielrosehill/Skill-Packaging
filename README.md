@@ -62,8 +62,10 @@ python3 scripts/cherry.py register <marketplace>/.claude-plugin/marketplace.json
 /plugin install skill-cherry-picker@danielrosehill
 ```
 
-Then run `setup`. Your settings live in `${WORKSPACE:skill-cherry-picker}/profile.json`
-(user-data folder), never in the plugin.
+Then run `setup`. Your settings live in `profile.json` in your data folder, never in the plugin. The
+folder follows the [Public Plugin, Private Overlay](https://github.com/danielrosehill/Public-Plugin-Private-Overlay)
+standard: your default pattern in `~/.config/plugin-data.env` (else `~/.claude-user-data/skill-cherry-picker/`),
+or the **Data folder** option Claude Code shows when you enable the plugin.
 
 ## Prior art
 
