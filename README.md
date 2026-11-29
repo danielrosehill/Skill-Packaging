@@ -1,4 +1,4 @@
-# Skill Cherry-Picker
+# Skill Packaging
 
 Package agent skills into your own plugin: pick them from other people's plugins and repos, or
 gather your own from wherever they've ended up. Every pick is checked against its licence,
@@ -42,16 +42,16 @@ no licence, proprietary or unrecognised **blocked** (use `inspired` or ask the a
 
 ## Script
 
-`scripts/cherry.py` (stdlib Python, needs `git`; JSON output):
+`scripts/skillpack.py` (stdlib Python, needs `git`; JSON output):
 
 ```bash
-python3 scripts/cherry.py fetch anthropics/skills            # shallow clone, pinned commit, skill list
-python3 scripts/cherry.py licence <clone> --skill-dir skills/docx --target private --mode adapted
-python3 scripts/cherry.py record <plugin> --skill docx-tools --repo anthropics/skills \
+python3 scripts/skillpack.py fetch anthropics/skills            # shallow clone, pinned commit, skill list
+python3 scripts/skillpack.py licence <clone> --skill-dir skills/docx --target private --mode adapted
+python3 scripts/skillpack.py record <plugin> --skill docx-tools --repo anthropics/skills \
   --path skills/docx --commit <sha> --licence Apache-2.0 --mode adapted --changes "..." \
   --licence-file <clone>/skills/docx/LICENSE.txt
-python3 scripts/cherry.py outdated <plugin>
-python3 scripts/cherry.py register <marketplace>/.claude-plugin/marketplace.json \
+python3 scripts/skillpack.py outdated <plugin>
+python3 scripts/skillpack.py register <marketplace>/.claude-plugin/marketplace.json \
   --name my-plugin --repo me/My-Plugin --description "..."
 ```
 
@@ -59,12 +59,12 @@ python3 scripts/cherry.py register <marketplace>/.claude-plugin/marketplace.json
 
 ```
 /plugin marketplace add danielrosehill/Claude-Code-Plugins
-/plugin install skill-cherry-picker@danielrosehill
+/plugin install skill-packaging@danielrosehill
 ```
 
 Then run `setup`. Your settings live in `profile.json` in your data folder, never in the plugin. The
 folder follows the [Public Plugin, Private Overlay](https://github.com/danielrosehill/Public-Plugin-Private-Overlay)
-standard: your default pattern in `~/.config/plugin-data.env` (else `~/.claude-user-data/skill-cherry-picker/`),
+standard: your default pattern in `~/.config/plugin-data.env` (else `~/.claude-user-data/skill-packaging/`),
 or the **Data folder** option Claude Code shows when you enable the plugin.
 
 ## Prior art

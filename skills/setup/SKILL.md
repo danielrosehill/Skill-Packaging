@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up Skill Cherry-Picker: your public and private marketplaces, plugin folder, author and default licence. Use on "set up cherry-picker".
+description: Set up Skill Packaging: your public and private marketplaces, plugin folder, author and default licence. Use on "set up skill packaging".
 ---
 
 # Setup

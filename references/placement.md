@@ -32,7 +32,7 @@ Then the marketplace, from the profile: **public** or **private**. Rules:
 ## Publish
 
 1. `git init`, commit, `gh repo create <owner>/<Repo> --public|--private --source=. --push`.
-2. Register: `python3 scripts/cherry.py register <marketplace local_path>/.claude-plugin/marketplace.json
+2. Register: `python3 scripts/skillpack.py register <marketplace local_path>/.claude-plugin/marketplace.json
    --name <plugin> --repo <owner>/<Repo> --description "..." --tags a,b [--category C]`,
    then commit and push the marketplace repo. Existing plugin: bump its version in both
    `plugin.json` and the marketplace entry instead.

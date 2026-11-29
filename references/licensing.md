@@ -11,7 +11,7 @@ use mode `inspired` or ask the author.
 | `adapted` | Upstream text/code, changed | Yes |
 | `inspired` | Written from scratch from the idea; no copied or closely paraphrased text or code | No (credit as courtesy) |
 
-## Verdicts (`scripts/cherry.py licence`)
+## Verdicts (`scripts/skillpack.py licence`)
 
 The script checks the skill folder's own licence file first, then a usable SKILL.md
 `license:` field, then the repo root, then `plugin.json`/`package.json`. A per-skill licence

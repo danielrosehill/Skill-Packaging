@@ -1,12 +1,12 @@
 {
-  "name": "skill-cherry-picker",
-  "version": "1.1.0",
-  "description": "Cherry-pick agent skills from other people's plugins and repos, or gather your own scattered ones, into your own public or private plugin: licence checks, attribution, pinned provenance, marketplace registration.",
+  "name": "skill-packaging",
+  "version": "2.0.0",
+  "description": "Skill packaging: gather agent skills from other people's plugins and repos, or your own scattered ones, into your own public or private plugin, with licence checks, attribution, pinned provenance and marketplace registration.",
   "author": {
     "name": "Daniel Rosehill",
     "url": "https://github.com/danielrosehill"
   },
-  "repository": "https://github.com/danielrosehill/Skill-Cherry-Picker",
+  "repository": "https://github.com/danielrosehill/Skill-Packaging",
   "license": "MIT",
   "keywords": [
     "skills",
@@ -21,7 +21,7 @@
     "data_dir": {
       "type": "directory",
       "title": "Data folder",
-      "description": "Your own settings for skill-cherry-picker. Leave empty to follow your default pattern (~/.config/plugin-data.env), else ~/.claude-user-data/skill-cherry-picker/",
+      "description": "Your own settings for skill-packaging. Leave empty to follow your default pattern (~/.config/plugin-data.env), else ~/.claude-user-data/skill-packaging/",
       "required": false
     }
   }

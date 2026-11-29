@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Skill Cherry-Picker helper: fetch, licence check, provenance, marketplace registration.
+"""Skill Packaging helper: fetch, licence check, provenance, marketplace registration.
 
 Stdlib only; needs `git` on PATH. All output is JSON on stdout.
 
@@ -73,7 +73,7 @@ def repo_url(spec):
 
 def cmd_fetch(a):
     url, slug = repo_url(a.repo)
-    base = Path(a.staging or tempfile.gettempdir()) / "skill-cherry-picker"
+    base = Path(a.staging or tempfile.gettempdir()) / "skill-packaging"
     base.mkdir(parents=True, exist_ok=True)
     dest = Path(tempfile.mkdtemp(prefix=slug.replace("/", "__") + "-", dir=base))
     cmd = ["git", "clone", "--quiet", "--depth", "1"] + (["--branch", a.ref] if a.ref else []) + [url, str(dest)]

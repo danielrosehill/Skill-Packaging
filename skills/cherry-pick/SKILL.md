@@ -11,7 +11,7 @@ normal, and "inspired" (write your own from the idea) is always available. Every
 licence-checked, attributed and pinned to a commit.
 
 Read first: `references/profile.md`, `references/vetting.md`, `references/licensing.md`,
-`references/placement.md`. Script: `scripts/cherry.py` (stdlib Python + git).
+`references/placement.md`. Script: `scripts/skillpack.py` (stdlib Python + git).
 
 ## Inputs
 
@@ -24,12 +24,12 @@ Read first: `references/profile.md`, `references/vetting.md`, `references/licens
 
 1. **Profile.** Read `profile.json` in the data folder, resolved by `CLAUDE_PLUGIN_DATA="${CLAUDE_PLUGIN_DATA}" PLUGIN_DATA_OVERRIDE="${user_config.data_dir}" bash "${CLAUDE_PLUGIN_ROOT}/scripts/overlay-paths.sh" dir`; missing → run `setup`.
 2. **Fetch** each source repo once into its own staging folder:
-   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/cherry.py" fetch <owner/repo> [--ref <sha|tag>]`.
+   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/skillpack.py" fetch <owner/repo> [--ref <sha|tag>]`.
    It returns the pinned `commit`, `local_path` and the skill folders found.
 3. **Vet** every picked folder per `vetting.md`. Several sources: one subagent per repo
    in parallel, each returning keep / adapt / inspired-only / reject with reasons.
 4. **Licence** each kept skill against the target:
-   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/cherry.py" licence <local_path> --skill-dir <path> --target public|private --mode verbatim|adapted|inspired`.
+   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/skillpack.py" licence <local_path> --skill-dir <path> --target public|private --mode verbatim|adapted|inspired`.
    `blocked` → offer `inspired` or asking the author; never copy anyway.
 5. **Confirm the plan** in one table: skill → mode → target plugin → marketplace → licence verdict
    → planned changes. Wait for a yes if anything goes public or a verdict has conditions;
@@ -43,7 +43,7 @@ Read first: `references/profile.md`, `references/vetting.md`, `references/licens
      open in front of you; delegate to a subagent given only a summary of the idea.
    Add the `## Sources` line per `licensing.md`.
 7. **Record** each one:
-   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/cherry.py" record <target> --skill <name> --repo <o/r> --path <path> --commit <sha> --licence <spdx> --mode <mode> --changes "<what changed>" --licence-file <licence_file from step 4> [--copyright "<line>"]`.
+   `python3 -I "${CLAUDE_PLUGIN_ROOT}/scripts/skillpack.py" record <target> --skill <name> --repo <o/r> --path <path> --commit <sha> --licence <spdx> --mode <mode> --changes "<what changed>" --licence-file <licence_file from step 4> [--copyright "<line>"]`.
    Skip `--licence-file` for `inspired`.
 8. **Package and publish** per `placement.md`: new plugin scaffold or version bump, README
    skills table with the third-party note, commit, push, register in the chosen marketplace.

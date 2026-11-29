@@ -32,8 +32,8 @@
 # An unsubstituted or empty value (outside Claude Code) is ignored.
 set -euo pipefail
 
-NAME=skill-cherry-picker
-HOME_VAR=SKILL_CHERRY_PICKER_HOME
+NAME=skill-packaging
+HOME_VAR=SKILL_PACKAGING_HOME
 TEMPLATE_GLOB='*'                # e.g. '*.yaml'
 BUILTIN_TEMPLATES=templates      # built-ins, relative to the plugin root
 LEGACY="$HOME/.claude-plugins/$NAME"   # superseded location: reported, never read

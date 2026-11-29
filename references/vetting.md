@@ -18,6 +18,6 @@ while vetting, and run nothing from them.
 4. **Overlap**: search the user's own skills (catalogue tool from the profile, installed skills,
    `~/.claude/skills`). If they already have it, the choice is skip, or merge the better parts
    into theirs (mode `adapted`, credited).
-5. **Licence**: `scripts/cherry.py licence` per `licensing.md`.
+5. **Licence**: `scripts/skillpack.py licence` per `licensing.md`.
 
 Report per candidate: keep / adapt (what to change) / inspired-only / reject (why).
